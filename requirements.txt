@@ -3,3 +3,6 @@ langchain
 langchain-community
 termcolor
 python-dotenv
+streamlit
+langchain-ollama
+langchain-core
